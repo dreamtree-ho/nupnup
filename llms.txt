@@ -23,6 +23,7 @@
 - [브리즈 루체 파자마](https://noopnoop.co.kr/product/breeze-%EB%B8%8C%EB%A6%AC%EC%A6%88-%EB%A3%A8%EC%B2%B4-%ED%8C%8C%EC%9E%90%EB%A7%88/690/category/63/display/1/): 브리즈 파자마
 
 ## 이야기(블로그)
+- [파자마 바짓단이 세탁 후 말려 올라가면 어떻게 펼쳐서 확인하나요?](https://nupnup.vercel.app/story/check-curled-pajama-hems-after-washing.html): 세탁한 파자마를 취급표시에 맞게 말린 뒤 바짓단을 펼쳐 좌우 끝선과 봉제 상태를 비교하세요.
 - [잠옷을 꺼내 입기 전 보관 중 생긴 접힌 자국은 어떻게 살펴보나요?](https://nupnup.vercel.app/story/inspect-fold-marks-on-stored-pajamas.html): 보관한 잠옷을 펼쳐 접힌 선과 얼룩을 구분하고, 입기 전 원단과 여밈 상태를 살펴보세요.
 - [잠옷 세탁망 크기는 옷을 넣었을 때 어떻게 확인하나요?](https://nupnup.vercel.app/story/check-pajama-mesh-bag-size.html): 잠옷을 세탁망에 넣고 지퍼를 닫았을 때 원단이 억지로 눌리거나 지퍼에 끼이지 않는지 확인하세요.
 - [로브 앞여밈이 한쪽으로 쏠릴 때 허리끈을 어떻게 맞추나요?](https://nupnup.vercel.app/story/align-robe-belt-when-front-shifts.html): 허리끈이 있는 로브라면 앞여밈의 양쪽 끝을 나란히 놓고 끈이 지나가는 위치와 양 끝 길이를 확인하세요.
@@ -54,4 +55,3 @@
 - [로브 허리끈이 세탁 후 꼬였을 때 어떻게 형태를 정리하나요?](https://nupnup.vercel.app/story/untwist-robe-belt-after-washing.html): 완전히 말린 끈을 평평하게 놓고 가운데부터 양끝으로 비틀림을 풀며 봉제선과 고리를 확인하는 순서
 - [잠옷의 소매 끝과 바짓단은 세탁 후 무엇을 확인하나요?](https://nupnup.vercel.app/story/inspect-pajama-cuffs-hems-after-washing.html): 완전히 말린 뒤 좌우 길이, 봉제선 비틀림과 울음, 남은 얼룩 및 실밥을 확인하는 순서
 - [잠옷을 세탁 후 바로 개지 못할 때 어떻게 두어야 하나요?](https://nupnup.vercel.app/story/store-clean-pajamas-before-folding.html): 완전히 마른 상태를 확인하고 깨끗한 곳에 펼쳐 두었다가 가능한 빨리 접어 보관하는 순서
-- [파자마 주머니 안쪽은 세탁 전에 어떻게 비우고 점검하나요?](https://nupnup.vercel.app/story/check-pajama-pockets-before-washing.html): 주머니의 물건과 종이 가루를 꺼내고 안감·모서리·봉제선과 얼룩을 확인하는 세탁 준비 순서
