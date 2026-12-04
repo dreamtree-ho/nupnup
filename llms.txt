@@ -23,6 +23,7 @@
 - [브리즈 루체 파자마](https://noopnoop.co.kr/product/breeze-%EB%B8%8C%EB%A6%AC%EC%A6%88-%EB%A3%A8%EC%B2%B4-%ED%8C%8C%EC%9E%90%EB%A7%88/690/category/63/display/1/): 브리즈 파자마
 
 ## 이야기(블로그)
+- [유니핏 파자마를 입고 앉을 때 허리선은 어떻게 확인하나요?](https://nupnup.vercel.app/story/check-uni-fit-pajama-waist-while-sitting.html): 유니핏 파자마를 입고 서 있을 때와 앉았을 때 허리선의 위치를 나눠 보고, 앞뒤가 접히거나 한쪽으로 밀리는지 확인하세요.
 - [브리즈 로브와 파자마를 함께 고를 때 소매 길이는 어떻게 비교하나요?](https://nupnup.vercel.app/story/compare-breeze-robe-pajama-sleeve-lengths.html): 브리즈 로브와 파자마를 겹쳐 입을 때는 각 제품의 소매 길이 측정 기준을 확인하고, 같은 자세에서 소매 끝 위치를 비교하세요.
 - [파자마의 패턴 무늬가 봉제선에서 어긋나 보이면 무엇을 확인하나요?](https://nupnup.vercel.app/story/check-pajama-pattern-at-seams.html): 파자마를 평평하게 놓고 원단의 접힘을 편 뒤 봉제선 양쪽의 무늬와 박음질 상태를 나란히 살펴보세요.
 - [잠옷 상의 단추를 잠갔을 때 앞자락 길이가 다르면 어떻게 비교하나요?](https://nupnup.vercel.app/story/compare-buttoned-pajama-front-hems.html): 잠옷 상의 단추를 위에서부터 바르게 잠그고 어깨선을 맞춘 뒤 양쪽 앞자락 끝의 높이를 비교하세요.
@@ -54,4 +55,3 @@
 - [잠옷을 세탁한 뒤 단추 주변 원단이 울면 어떻게 확인하나요?](https://nupnup.vercel.app/story/inspect-puckering-around-pajama-buttons.html): 완전히 말린 뒤 단추와 단춧구멍, 앞여밈 봉제선의 울음 범위와 손상을 비교하는 순서
 - [겨울 잠옷을 처음 꺼낼 때 보풀과 정전기를 어떻게 점검하나요?](https://nupnup.vercel.app/story/check-winter-pajamas-pilling-static.html): 보관한 잠옷의 마찰 부위 보풀과 겹친 원단의 정전기, 봉제선과 취급표시를 확인하는 순서
 - [잠옷에 향수 냄새가 남았을 때 바로 세탁해야 하나요?](https://nupnup.vercel.app/story/wash-pajamas-after-perfume-smell.html): 향수 냄새와 자국, 피부 불편을 확인하고 통풍 또는 전처리 후 세탁 여부를 정하는 기준
-- [잠옷을 계절 교체용 상자에 넣을 때 어떤 순서로 접나요?](https://nupnup.vercel.app/story/fold-pajamas-for-seasonal-storage-box.html): 완전히 마른 잠옷의 상의와 하의를 정리하고 무게와 장식을 살펴 상자에 쌓는 순서
