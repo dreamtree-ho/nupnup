@@ -23,6 +23,7 @@
 - [브리즈 루체 파자마](https://noopnoop.co.kr/product/breeze-%EB%B8%8C%EB%A6%AC%EC%A6%88-%EB%A3%A8%EC%B2%B4-%ED%8C%8C%EC%9E%90%EB%A7%88/690/category/63/display/1/): 브리즈 파자마
 
 ## 이야기(블로그)
+- [로브 끝단 파이핑이 접혀 보일 때 어떤 부분을 살펴보나요?](https://nupnup.vercel.app/story/check-folded-robe-edge-piping.html): 로브 끝단 파이핑이 접혀 보이면 로브를 평평하게 펼쳐 안쪽 원단과 봉제선이 함께 말렸는지 확인하고, 힘을 주지 않고 형태를 살펴보세요.
 - [잠옷 상의 가슴 주머니가 뒤집힌 채 마르면 어떻게 정리하나요?](https://nupnup.vercel.app/story/reshape-inside-out-pajama-chest-pocket.html): 잠옷 가슴 주머니가 뒤집힌 채 말랐다면 안쪽에 낀 부분을 확인하고, 주머니 입구와 봉제선을 잡아당기지 않으면서 원단을 펴세요.
 - [파자마 원단이 세탁 후 뻣뻣하게 느껴지면 무엇을 먼저 확인하나요?](https://nupnup.vercel.app/story/check-stiff-pajama-fabric-after-washing.html): 파자마가 세탁 뒤 뻣뻣하다면 제품 취급표시와 실제 세탁·건조 과정을 먼저 대조하고, 완전히 마른 상태에서 원단을 다시 확인하세요.
 - [로브 목뒤 라벨이 거슬릴 때 관리 정보는 어디에서 확인하나요?](https://nupnup.vercel.app/story/find-robe-care-info-when-neck-label-irritates.html): 로브 목뒤 라벨을 손대기 전 내용을 확인하고, 다른 안쪽 라벨과 해당 제품 상세 안내에서 취급표시를 찾으세요.
@@ -54,4 +55,3 @@
 - [잠옷 보관 서랍에 제습제를 둘 때 원단과 닿아도 되나요?](https://nupnup.vercel.app/story/desiccant-in-pajama-drawer.html): 제습제 표시와 포장·용기 상태를 확인하고 잠옷과 떨어진 자리에 두는 서랍 보관 기준
 - [겨울 잠옷 위에 로브를 겹쳐 입을 때 무엇을 확인하나요?](https://nupnup.vercel.app/story/layer-robe-over-winter-pajamas.html): 잠옷과 로브의 소매·허리끈·실내 착용감을 확인하고 더울 때 벗어 조절하는 순서
 - [잠옷을 다른 가족의 옷과 함께 세탁할 때 무엇을 나눠 봐야 하나요?](https://nupnup.vercel.app/story/wash-pajamas-with-family-clothes.html): 취급표시와 색상, 보풀과 오염 정도로 가족 빨래와 잠옷을 함께 세탁할지 나누는 기준
-- [로브를 옷걸이에 걸어 보관할 때 허리끈은 어떻게 정리하나요?](https://nupnup.vercel.app/story/hang-robe-with-belt-for-storage.html): 완전히 말린 로브의 허리끈을 구분하고 고리와 어깨선에 당김이 몰리지 않도록 보관하는 순서
