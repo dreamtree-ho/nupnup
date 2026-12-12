@@ -5,7 +5,15 @@
     <link>https://nupnup.vercel.app/story/</link>
     <description>기분 좋은 밤을 만드는 noop noop의 홈웨어와 브랜드 이야기</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <item>
+      <title>잠옷의 세탁 기호를 사진으로 남길 때 제품 정보는 어떻게 함께 기록하나요?</title>
+      <link>https://nupnup.vercel.app/story/record-pajama-care-symbols-with-product-details.html</link>
+      <description>잠옷 세탁 기호를 찍을 때는 글씨가 읽히는 라벨 사진과 제품명·옵션을 함께 기록하고, 상의와 하의의 표기는 따로 확인하세요.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+      <guid isPermaLink="true">https://nupnup.vercel.app/story/record-pajama-care-symbols-with-product-details.html</guid>
+    </item>
+
     <item>
       <title>로브의 취급표시와 해당 제품 안내가 다르게 보이면 무엇을 먼저 확인하나요?</title>
       <link>https://nupnup.vercel.app/story/resolve-robe-care-label-product-guide-mismatch.html</link>
@@ -156,14 +164,6 @@
       <description>로브 고리에서 실이 보이면 고리의 연결 위치와 봉제선, 실이 이어진 방향을 먼저 살펴보세요.</description>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
       <guid isPermaLink="true">https://nupnup.vercel.app/story/inspect-loose-threads-on-robe-loop.html</guid>
-    </item>
-
-    <item>
-      <title>잠옷 허리 고무줄이 한쪽으로 말리면 어떻게 확인하나요?</title>
-      <link>https://nupnup.vercel.app/story/check-rolled-pajama-waist-elastic.html</link>
-      <description>잠옷 허리 부분을 평평하게 놓고 좌우 모양과 접힘 위치를 비교한 뒤, 안쪽 봉제선과 착용 시 당김을 확인하세요.</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0900</pubDate>
-      <guid isPermaLink="true">https://nupnup.vercel.app/story/check-rolled-pajama-waist-elastic.html</guid>
     </item>
 
   </channel>
