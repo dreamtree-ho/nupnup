@@ -423,7 +423,7 @@
       box.innerHTML = (failMsg ? '<div class="sk-error" style="margin-bottom:16px">' + esc(failMsg) + '</div>' : '') +
         '<form class="sk-cols" novalidate><div>' +
         '<div class="sk-panel"><h2>주문하는 분</h2><div class="sk-grid2"><div class="sk-field"><label for="sk-name">이름</label><input id="sk-name" name="name" autocomplete="name" required maxlength="30"></div>' +
-        '<div class="sk-field"><label for="sk-phone">휴대폰</label><input id="sk-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="01012345678" required maxlength="20"></div></div>' +
+        '<div class="sk-field"><label for="sk-phone">휴대폰</label><input id="sk-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" required maxlength="20"></div></div>' +
         '<div class="sk-field"><label for="sk-email">이메일 (선택)</label><input id="sk-email" name="email" type="email" autocomplete="email" maxlength="80"></div></div>' +
         '<div class="sk-panel"><h2>받는 곳</h2><div class="sk-field"><label for="sk-addr">주소</label><input id="sk-addr" name="address" autocomplete="street-address" placeholder="도로명 주소" required maxlength="120"></div>' +
         '<div class="sk-grid2"><div class="sk-field"><label for="sk-addr2">상세 주소</label><input id="sk-addr2" name="address2" maxlength="80"></div><div class="sk-field"><label for="sk-zip">우편번호 (선택)</label><input id="sk-zip" name="zip" inputmode="numeric" maxlength="7"></div></div>' +
@@ -458,7 +458,7 @@
         var f = new FormData(form), g = function (k) { return String(f.get(k) || '').trim(); };
         var phone = g('phone').replace(/[^0-9]/g, '');
         if (!g('name')) return (err.textContent = '이름을 적어 주세요.');
-        if (!/^01[0-9]{8,9}$/.test(phone)) return (err.textContent = '휴대폰 번호를 숫자로 적어 주세요. 예) 01012345678');
+        if (!/^01[0-9]{8,9}$/.test(phone)) return (err.textContent = '휴대폰 번호를 숫자로 적어 주세요.');
         if (!g('address')) return (err.textContent = '받는 주소를 적어 주세요.');
         if (!f.get('agree')) return (err.textContent = '개인정보 전달에 동의해 주세요.');
         var customer = { name: g('name'), phone: phone, email: g('email'), address: g('address'), address2: g('address2'), zip: g('zip'), memo: g('memo') };
