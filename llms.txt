@@ -23,6 +23,7 @@
 - [브리즈 루체 파자마](https://noopnoop.co.kr/product/breeze-%EB%B8%8C%EB%A6%AC%EC%A6%88-%EB%A3%A8%EC%B2%B4-%ED%8C%8C%EC%9E%90%EB%A7%88/690/category/63/display/1/): 브리즈 파자마
 
 ## 이야기(블로그)
+- [겨울 파자마를 겹쳐 입을 때 상의 옆선이 당기는지 어떻게 살펴보나요?](https://nupnup.vercel.app/story/check-pajama-side-seam-when-layering-in-winter.html): 겨울 파자마를 겹쳐 입을 때는 상의 옆선의 위치를 서 있을 때와 앉을 때 비교하고, 안쪽 옷이 말리거나 봉제선이 당기는지 확인하세요.
 - [잠옷의 세탁 기호를 사진으로 남길 때 제품 정보는 어떻게 함께 기록하나요?](https://nupnup.vercel.app/story/record-pajama-care-symbols-with-product-details.html): 잠옷 세탁 기호를 찍을 때는 글씨가 읽히는 라벨 사진과 제품명·옵션을 함께 기록하고, 상의와 하의의 표기는 따로 확인하세요.
 - [로브의 취급표시와 해당 제품 안내가 다르게 보이면 무엇을 먼저 확인하나요?](https://nupnup.vercel.app/story/resolve-robe-care-label-product-guide-mismatch.html): 로브 취급표시와 제품 안내가 다르게 보이면 같은 제품·옵션인지 확인하고, 세탁 전에 표기와 안내를 기록해 판매처에 문의하세요.
 - [잠옷을 접어 보관할 때 상의 어깨선은 어디에 맞추나요?](https://nupnup.vercel.app/story/align-pajama-top-shoulder-seams-when-folding.html): 잠옷 상의를 접을 때는 앞판을 펼쳐 양쪽 어깨선과 목둘레의 위치를 보고, 원단을 당기지 않은 상태에서 좌우를 맞춰 접으세요.
@@ -54,4 +55,3 @@
 
 - [로브 소매를 접어 입을 때 파이핑과 봉제선을 어떻게 정리하나요?](https://nupnup.vercel.app/story/fold-robe-sleeves-with-piping.html): 로브 소매의 파이핑과 봉제선을 살펴 접는 폭을 맞추고, 팔을 움직여 당김을 확인하는 순서입니다.
 - [잠옷을 세탁한 뒤 안쪽 봉제선이 까끌해지면 무엇을 확인하나요?](https://nupnup.vercel.app/story/check-rough-pajama-inner-seams-after-washing.html): 세탁 후 까끌해진 잠옷 안쪽의 실밥, 열린 봉제선, 잔여물과 취급표시를 살피는 순서입니다.
-- [두꺼운 겨울 잠옷과 얇은 옷을 함께 세탁해도 되나요?](https://nupnup.vercel.app/story/wash-heavy-winter-pajamas-with-light-clothes.html): 겨울 잠옷과 얇은 옷의 취급표시·색상·보풀과 세탁 조건을 비교해 함께 세탁할지 결정하는 기준입니다.
