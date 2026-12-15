@@ -54,6 +54,7 @@
   function build(sc) {
     var clip = isPortrait && sc.dataset.clipM ? sc.dataset.clipM : sc.dataset.clip;
     var poster = isPortrait && sc.dataset.posterM ? sc.dataset.posterM : sc.dataset.poster;
+    var loops = sc.dataset.playback === 'loop';
     var screens = Math.max(1, parseFloat(sc.dataset.scroll) || 3);
 
     /* 문구 덩어리를 잠시 떼어 두고 무대를 만든 뒤 다시 넣습니다 */
@@ -115,7 +116,9 @@
       v.className = 'rd-scrub__video';
       v.muted = true; v.playsInline = true; v.preload = 'auto';
       v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
-      v.addEventListener('loadeddata', function () {
+      v.loop = loops;
+      v.autoplay = loops;
+      v.addEventListener(loops ? 'playing' : 'loadeddata', function () {
         S.ready = true;
         sc.classList.add('rd-scrub--has-video');
       }, { once: true });
@@ -168,7 +171,7 @@
         if (isNaN(a) || isNaN(z)) { b.classList.add('on'); return; }
         b.classList.toggle('on', p >= a && p <= z);
       });
-      if (!driving) { driving = true; requestAnimationFrame(drive); }
+      if (!loops && !driving) { driving = true; requestAnimationFrame(drive); }
     }
 
     /* 화면 가까이 오면 그때 받습니다 (첫 화면이면 즉시) */
