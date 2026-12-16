@@ -40,6 +40,95 @@ document.querySelectorAll('#year').forEach((year) => {
   year.textContent = new Date().getFullYear();
 });
 
+// Keep the original text available until the complete label has loaded.
+const labelsRoot = new URL('assets/labels/', document.currentScript.src);
+function showLabel(element, phrase, file) {
+  const image = new Image();
+  image.alt = '';
+  image.className = 'fixed-label';
+  image.onload = () => {
+    if (element.textContent !== phrase) return;
+    const text = document.createElement('span');
+    text.className = 'sr-only';
+    text.append(...element.childNodes);
+    element.append(text, image);
+  };
+  image.src = new URL(file + '.png', labelsRoot);
+}
+
+const fixedPhrases = new Map([
+  ["© 2027 noop noop", "copyright-2027"],
+  ["EMAIL", "email"],
+  ["INSTAGRAM", "instagram"],
+  ["NAVER BLOG", "naver-blog"],
+  ["HOMEWEAR FOR GOOD NIGHTS", "homewear-for-good-nights"],
+  ["SCROLL", "scroll"],
+  ["ONE FIT, EVERY YOU", "one-fit-every-you"],
+  ["OUR PROMISE", "our-promise"],
+  ["SAY HELLO", "say-hello"],
+  ["Email", "blue-email"],
+  ["Instagram", "blue-instagram"],
+  ["Store", "blue-store"],
+  ["SHOP", "blue-shop"],
+  ["FOUNDER'S STORY", "blue-founder-s-story"],
+  ["LET'S TALK", "blue-let-s-talk"],
+  ["CURATED FOR YOUR NIGHT", "blue-curated-for-your-night"],
+  ["LATEST STORIES", "blue-latest-stories"],
+  ["noop noop", "blue-noop-noop"],
+  ["NOOP NOOP", "noop-noop"],
+  ["BRAND SCENE 01", "brand-scene-01"],
+  ["THE BEGINNING", "the-beginning"],
+  ["THE HARDEST PART", "the-hardest-part"],
+  ["OUR STANDARD", "our-standard"],
+  ["ONE CUSTOMER", "one-customer"],
+  ["TIMELINE", "timeline"],
+  ["CONTACT NOOP NOOP", "contact-noop-noop"],
+  ["ABOUT NOOP NOOP", "about-noop-noop"],
+  ["OUR NIGHTWEAR", "our-nightwear"],
+  ["JOURNAL", "journal"],
+  ["ALL PRODUCTS", "all-products"],
+  ["NOOP NOOP JOURNAL", "noop-noop-journal"],
+  ["© 2026 noop noop", "copyright-2026"],
+  ["SOFT HOURS", "soft-hours"],
+  ["UNI-FIT", "uni-fit"],
+  ["GOOD NIGHT", "good-night"],
+  ["BETTER MORNING", "better-morning"],
+]);
+
+function applyFixedPhrases() {
+  const selectors = [
+    '.footer-bottom > span', '.footer-contact-links a', '.message-bar > span',
+    '.section-meta > span', '.eyebrow', '.contact-option > span',
+    '.rd-scrub__kicker', '.rd-scrub__cue > span', '.post-tags > span',
+    '.about-hero-image figcaption > span'
+  ];
+  document.querySelectorAll(selectors.join(',')).forEach((label) => {
+    const phrase = label.textContent;
+    const file = fixedPhrases.get(phrase);
+    if (file) showLabel(label, phrase, file);
+  });
+}
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', applyFixedPhrases, { once: true });
+} else {
+  applyFixedPhrases();
+}
+
+function markCollectionLabel(element) {
+  const node = element.firstChild;
+  if (!node || node.nodeType !== Node.TEXT_NODE) return;
+  const match = node.data.match(/\[ Uni-Fit \] Pure|\[ Breeze \]|Uni-Fit/);
+  if (!match) return;
+  const label = document.createElement('span');
+  label.textContent = match[0];
+  const token = node.splitText(match.index);
+  token.splitText(match[0].length);
+  token.replaceWith(label);
+  const artwork = { 'Uni-Fit': 'uni-fit-title', '[ Uni-Fit ] Pure': 'uni-fit-pure', '[ Breeze ]': 'breeze' };
+  showLabel(label, match[0], artwork[match[0]]);
+}
+document.querySelectorAll('article p').forEach(markCollectionLabel);
+
 const observeNewReveal = (item) => {
   if (reduceMotion || !revealObserver) item.classList.add('is-visible');
   else revealObserver.observe(item);
@@ -74,6 +163,7 @@ const createProductCard = (product, index) => {
   copy.className = 'product-copy';
   const name = document.createElement('h3');
   name.textContent = product.name;
+  markCollectionLabel(name);
   const tagline = document.createElement('p');
   tagline.className = 'product-tagline';
   tagline.textContent = product.tagline || '';
@@ -176,6 +266,7 @@ const renderFeaturedProduct = async (container) => {
     meta.innerHTML = '<span>01</span><span>CURATED PICK</span>';
     const title = document.createElement('h2');
     title.textContent = product.name;
+    markCollectionLabel(title);
     const tagline = document.createElement('p');
     tagline.className = 'featured-tagline';
     tagline.textContent = product.tagline || '';

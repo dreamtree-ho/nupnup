@@ -198,6 +198,9 @@
           '</div>';
       }
       bodyEl.innerHTML = html;
+      if (typeof markCollectionLabel === 'function') {
+        bodyEl.querySelectorAll('.rdcart__line b').forEach(markCollectionLabel);
+      }
     }
 
     askEl.setAttribute('href', 'sms:&body=' + encodeURIComponent(orderText()));

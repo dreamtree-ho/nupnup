@@ -1,3 +1,5 @@
+@import url("../assets/hanno-face.css");
+
 /* ============================================================
    실행학교 4주차 · 미니 쇼핑몰 키트 — 스타일
    내 사이트 색·서체에 맞출 때는 맨 위 변수만 바꾸면 돼요.
@@ -16,6 +18,9 @@
   --sk-maxw: 1120px;       /* 본문 최대 폭 */
 }
 
+body[data-shop-page]:not([data-shop-page="admin"]), body.home-page {
+  --sk-font: "Hanno", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
 .sk-page { background: var(--sk-page); color: var(--sk-ink); font-family: var(--sk-font); min-height: 60vh; }
 .sk-page *, .sk-page *::before, .sk-page *::after { box-sizing: border-box; }
 .sk-wrap { max-width: var(--sk-maxw); margin: 0 auto; padding: clamp(28px, 5vw, 56px) 20px 80px; }

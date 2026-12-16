@@ -11,7 +11,7 @@
   --cart-line:   #e7e3dd;   /* 구분선 */
   --cart-accent: #c8452d;   /* 뱃지 · 강조 */
   --cart-radius: 14px;      /* 모서리 둥글기 */
-  --cart-font:   "Pretendard", sans-serif;
+  --cart-font:   var(--customer-cart-font, "Pretendard", sans-serif);
 }
 
 /* ───────── 열렸을 때 배경 스크롤 잠금 ───────── */
