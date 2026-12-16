@@ -23,6 +23,7 @@
 - [브리즈 루체 파자마](https://noopnoop.co.kr/product/breeze-%EB%B8%8C%EB%A6%AC%EC%A6%88-%EB%A3%A8%EC%B2%B4-%ED%8C%8C%EC%9E%90%EB%A7%88/690/category/63/display/1/): 브리즈 파자마
 
 ## 이야기(블로그)
+- [파자마를 세탁한 뒤 단추 구멍 주변이 당겨 보이면 무엇을 살펴보나요?](https://nupnup.vercel.app/story/check-pajama-buttonhole-after-washing.html): 파자마를 세탁한 뒤 단추 구멍 주변이 당겨 보이면 단추를 풀고 원단을 평평하게 놓아 구멍 둘레의 봉제선과 실 상태를 확인하세요.
 - [로브 주머니 안감이 말려 나온 채 마르면 어떻게 정리하나요?](https://nupnup.vercel.app/story/restore-robe-pocket-lining-after-drying.html): 로브 주머니 안감이 말려 나온 채 마르면 주머니를 비우고 뒤집힌 부분을 손으로 펴서 입구와 안감의 위치를 확인하세요.
 - [겨울 파자마를 겹쳐 입을 때 상의 옆선이 당기는지 어떻게 살펴보나요?](https://nupnup.vercel.app/story/check-pajama-side-seam-when-layering-in-winter.html): 겨울 파자마를 겹쳐 입을 때는 상의 옆선의 위치를 서 있을 때와 앉을 때 비교하고, 안쪽 옷이 말리거나 봉제선이 당기는지 확인하세요.
 - [잠옷의 세탁 기호를 사진으로 남길 때 제품 정보는 어떻게 함께 기록하나요?](https://nupnup.vercel.app/story/record-pajama-care-symbols-with-product-details.html): 잠옷 세탁 기호를 찍을 때는 글씨가 읽히는 라벨 사진과 제품명·옵션을 함께 기록하고, 상의와 하의의 표기는 따로 확인하세요.
@@ -53,5 +54,3 @@
 - [파자마를 세탁한 뒤 주머니 입구가 벌어지면 어떻게 점검하나요?](https://nupnup.vercel.app/story/check-gaping-pajama-pocket-opening.html): 세탁 뒤 파자마 주머니 입구가 벌어졌다면 옷을 평평하게 놓고 좌우 모양과 봉제선을 살펴보는 순서입니다.
 
 - [잠옷 상하의 색이 다르게 바래 보일 때 어떻게 비교하나요?](https://nupnup.vercel.app/story/compare-faded-pajama-top-and-bottom.html): 잠옷 상하의를 같은 조명에서 나란히 놓고 색 차이를 확인한 뒤 취급표시와 세탁 기록을 비교하는 순서입니다.
-
-- [로브 소매를 접어 입을 때 파이핑과 봉제선을 어떻게 정리하나요?](https://nupnup.vercel.app/story/fold-robe-sleeves-with-piping.html): 로브 소매의 파이핑과 봉제선을 살펴 접는 폭을 맞추고, 팔을 움직여 당김을 확인하는 순서입니다.
