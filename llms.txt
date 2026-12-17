@@ -23,6 +23,7 @@
 - [브리즈 루체 파자마](https://noopnoop.co.kr/product/breeze-%EB%B8%8C%EB%A6%AC%EC%A6%88-%EB%A3%A8%EC%B2%B4-%ED%8C%8C%EC%9E%90%EB%A7%88/690/category/63/display/1/): 브리즈 파자마
 
 ## 이야기(블로그)
+- [잠옷을 접어 보관할 때 깃과 목둘레의 형태는 어떻게 맞추나요?](https://nupnup.vercel.app/story/fold-pajama-collar-neckline-for-storage.html): 잠옷을 접어 보관할 때는 깃과 목둘레를 먼저 평평하게 펴고 좌우 모양을 확인한 뒤 어깨와 소매를 접어 주세요.
 - [파자마를 세탁한 뒤 단추 구멍 주변이 당겨 보이면 무엇을 살펴보나요?](https://nupnup.vercel.app/story/check-pajama-buttonhole-after-washing.html): 파자마를 세탁한 뒤 단추 구멍 주변이 당겨 보이면 단추를 풀고 원단을 평평하게 놓아 구멍 둘레의 봉제선과 실 상태를 확인하세요.
 - [로브 주머니 안감이 말려 나온 채 마르면 어떻게 정리하나요?](https://nupnup.vercel.app/story/restore-robe-pocket-lining-after-drying.html): 로브 주머니 안감이 말려 나온 채 마르면 주머니를 비우고 뒤집힌 부분을 손으로 펴서 입구와 안감의 위치를 확인하세요.
 - [겨울 파자마를 겹쳐 입을 때 상의 옆선이 당기는지 어떻게 살펴보나요?](https://nupnup.vercel.app/story/check-pajama-side-seam-when-layering-in-winter.html): 겨울 파자마를 겹쳐 입을 때는 상의 옆선의 위치를 서 있을 때와 앉을 때 비교하고, 안쪽 옷이 말리거나 봉제선이 당기는지 확인하세요.
@@ -52,5 +53,3 @@
 - [겨울 여행용 잠옷은 눌러 접어도 괜찮나요?](https://nupnup.vercel.app/story/pack-winter-pajamas-for-travel.html): 겨울 여행용 잠옷을 챙길 때는 접기 전 취급표시와 옷의 상태를 보고, 가방에서 꺼낸 뒤 눌린 부분을 확인하세요.
 - [잠옷을 선물할 때 세탁 안내를 어떻게 함께 전달하나요?](https://nupnup.vercel.app/story/share-pajama-care-instructions-with-gift.html): 잠옷을 선물할 때 실제 제품의 취급표시 위치와 확인 방법을 함께 알려 주는 간단한 방법입니다.
 - [파자마를 세탁한 뒤 주머니 입구가 벌어지면 어떻게 점검하나요?](https://nupnup.vercel.app/story/check-gaping-pajama-pocket-opening.html): 세탁 뒤 파자마 주머니 입구가 벌어졌다면 옷을 평평하게 놓고 좌우 모양과 봉제선을 살펴보는 순서입니다.
-
-- [잠옷 상하의 색이 다르게 바래 보일 때 어떻게 비교하나요?](https://nupnup.vercel.app/story/compare-faded-pajama-top-and-bottom.html): 잠옷 상하의를 같은 조명에서 나란히 놓고 색 차이를 확인한 뒤 취급표시와 세탁 기록을 비교하는 순서입니다.
