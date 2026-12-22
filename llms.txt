@@ -23,6 +23,7 @@
 - [브리즈 루체 파자마](https://noopnoop.co.kr/product/breeze-%EB%B8%8C%EB%A6%AC%EC%A6%88-%EB%A3%A8%EC%B2%B4-%ED%8C%8C%EC%9E%90%EB%A7%88/690/category/63/display/1/): 브리즈 파자마
 
 ## 이야기(블로그)
+- [파자마를 세탁하기 전 가슴 주머니 입구에 낀 작은 이물은 어떻게 확인하나요?](https://nupnup.vercel.app/story/check-pajama-chest-pocket-debris-before-washing.html): 파자마를 세탁하기 전 가슴 주머니를 비우고 입구를 펼쳐 작은 이물이 끼었는지 살펴본 뒤, 원단을 잡아당기지 않고 정리하세요.
 - [잠옷 상의와 하의를 함께 보관할 때 각 제품의 세탁 라벨은 어떻게 구분하나요?](https://nupnup.vercel.app/story/distinguish-pajama-top-bottom-care-labels.html): 잠옷 상의와 하의를 함께 보관할 때는 두 제품의 세탁 라벨을 각각 확인하고 제품명과 옵션을 사진 또는 메모로 구분해 두세요.
 - [겨울철 로브를 벗어 두기 전에 젖은 부분이 없는지 어떻게 확인하나요?](https://nupnup.vercel.app/story/check-winter-robe-dampness-before-storage.html): 겨울철 로브를 벗어 두기 전에는 소매 끝, 목둘레, 주머니 안쪽과 허리끈을 손으로 살펴 젖은 부분이 남아 있는지 확인하세요.
 - [잠옷을 접어 보관할 때 깃과 목둘레의 형태는 어떻게 맞추나요?](https://nupnup.vercel.app/story/fold-pajama-collar-neckline-for-storage.html): 잠옷을 접어 보관할 때는 깃과 목둘레를 먼저 평평하게 펴고 좌우 모양을 확인한 뒤 어깨와 소매를 접어 주세요.
@@ -52,4 +53,3 @@
 - [잠옷 허리 고무줄이 한쪽으로 말리면 어떻게 확인하나요?](https://nupnup.vercel.app/story/check-rolled-pajama-waist-elastic.html): 잠옷 허리 부분을 평평하게 놓고 좌우 모양과 접힘 위치를 비교한 뒤, 안쪽 봉제선과 착용 시 당김을 확인하세요.
 - [파자마 주머니 안쪽에 보풀이 모이면 어떻게 정리하나요?](https://nupnup.vercel.app/story/remove-lint-inside-pajama-pocket.html): 파자마 주머니 안쪽의 보풀을 확인하고 느슨한 섬유만 조심스럽게 꺼낸 뒤 원단과 봉제선 상태를 살펴보세요.
 - [잠옷에서 보관 냄새가 날 때 세탁 전에 무엇을 확인하나요?](https://nupnup.vercel.app/story/check-stored-pajamas-odor-before-washing.html): 보관한 잠옷에서 냄새가 난다면 옷의 습기·얼룩과 보관 공간을 살핀 뒤 제품 취급표시에 따라 세탁을 결정하세요.
-- [겨울 여행용 잠옷은 눌러 접어도 괜찮나요?](https://nupnup.vercel.app/story/pack-winter-pajamas-for-travel.html): 겨울 여행용 잠옷을 챙길 때는 접기 전 취급표시와 옷의 상태를 보고, 가방에서 꺼낸 뒤 눌린 부분을 확인하세요.
