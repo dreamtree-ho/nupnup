@@ -23,6 +23,7 @@
 - [브리즈 루체 파자마](https://noopnoop.co.kr/product/breeze-%EB%B8%8C%EB%A6%AC%EC%A6%88-%EB%A3%A8%EC%B2%B4-%ED%8C%8C%EC%9E%90%EB%A7%88/690/category/63/display/1/): 브리즈 파자마
 
 ## 이야기(블로그)
+- [파자마 상의를 세탁한 뒤 커프스 안쪽이 덜 말랐는지 어떻게 확인하나요?](https://nupnup.vercel.app/story/check-pajama-cuff-inside-after-washing.html): 세탁한 파자마 상의의 커프스 안쪽을 가볍게 펼쳐 양쪽의 촉감과 접힌 부분을 비교하고, 물기가 느껴지면 보관 전에 다시 확인하세요.
 - [겨울 여행 뒤 로브 안쪽 솔기에 작은 이물이 끼어 있으면 어떻게 확인하나요?](https://nupnup.vercel.app/story/check-robe-inner-seam-debris-after-winter-trip.html): 겨울 여행 뒤 로브 안쪽 솔기에 이물이 보이면 로브를 펼쳐 솔기 방향을 따라 살펴보고, 실과 구분되지 않으면 억지로 떼지 마세요.
 - [로브 앞자락이 옷걸이에서 한쪽으로 쏠릴 때 어떻게 균형을 맞추나요?](https://nupnup.vercel.app/story/balance-robe-front-panels-on-hanger.html): 로브를 옷걸이에 걸었을 때 앞자락이 한쪽으로 쏠리면 어깨 위치와 양쪽 앞자락의 겹침, 허리끈 위치를 차례로 확인하세요.
 - [파자마를 세탁하기 전 가슴 주머니 입구에 낀 작은 이물은 어떻게 확인하나요?](https://nupnup.vercel.app/story/check-pajama-chest-pocket-debris-before-washing.html): 파자마를 세탁하기 전 가슴 주머니를 비우고 입구를 펼쳐 작은 이물이 끼었는지 살펴본 뒤, 원단을 잡아당기지 않고 정리하세요.
@@ -52,4 +53,3 @@
 - [파자마를 겨울철 실내 난방기 가까이에 말려도 되나요?](https://nupnup.vercel.app/story/dry-pajamas-away-from-indoor-heater.html): 파자마는 실내 난방기에 걸치거나 가까이 두고 말리지 마세요. 난방기와 거리를 두고 제품 취급표시를 확인해 건조하세요.
 - [잠옷을 접어 선물 상자에 넣을 때 단추는 어떻게 두나요?](https://nupnup.vercel.app/story/fold-pajamas-with-buttons-for-gift-box.html): 잠옷을 선물 상자에 넣기 전 단추를 확인하고, 접힌 원단과 단추가 한곳에 겹쳐 눌리지 않게 정리하세요.
 - [로브 고리 부분의 실이 풀려 보이면 무엇을 점검하나요?](https://nupnup.vercel.app/story/inspect-loose-threads-on-robe-loop.html): 로브 고리에서 실이 보이면 고리의 연결 위치와 봉제선, 실이 이어진 방향을 먼저 살펴보세요.
-- [잠옷 허리 고무줄이 한쪽으로 말리면 어떻게 확인하나요?](https://nupnup.vercel.app/story/check-rolled-pajama-waist-elastic.html): 잠옷 허리 부분을 평평하게 놓고 좌우 모양과 접힘 위치를 비교한 뒤, 안쪽 봉제선과 착용 시 당김을 확인하세요.
