@@ -24,6 +24,7 @@
 
 ## 이야기(블로그)
 
+- [새 잠옷을 샀는데, 왜 또 목 늘어난 잠옷을 입고 있을까요?](https://nupnup.vercel.app/story/favorite-old-pajamas.html): 늘 입던 잠옷이 있었어요. 어느 날 거울을 보니 목이 늘어나서 어깨까지 보이더라고요.
 - [매장 인테리어, 볼수록 고르기가 어려워요](https://nupnup.vercel.app/story/store-interior-furniture-choices.html): 눕눕의 공간을 꾸미기 위해 컨셉과 가구를 고르는 중이에요. 선택지가 늘수록 결정이 어려워지는 마음과 배치에 관한 고민을 남깁니다.
 
 - [기분 좋은 매장은 무엇부터 다를까요? — 눕눕의 공간 준비 기록](https://nupnup.vercel.app/story/store-preparation-customer-feeling.html): 망원·연남·합정의 매장 11곳을 둘러본 뒤 남은 질문들. 고객이 어떤 기분으로 머물다 갈지를 생각하는 눕눕의 공간 준비 기록입니다.
